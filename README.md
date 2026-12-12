@@ -4,7 +4,7 @@
 - 🌱 I'm currently learning **AWS, CyberSecurity and DevOps.**
 - 💬 Feel free to reach out for collaborations or discussions!
 - 😄 Pronouns: **he/him/his**
-- 📫 How to reach me: **[Email](mailto:contact@prateekpurohit.tech)** / **[LinkedIn](https://www.linkedin.com/in/prateek-purohit-3a96a728a)** / **[Website](https://www.prateekpurohit.tech)**
+- 📫 How to reach me: **[Email](mailto:prateek.purohit07@gmail.com)** / **[LinkedIn](https://www.linkedin.com/in/prateek-purohit-3a96a728a)** / **[Website](https://www.prateekpurohit.tech)**
 - ⚡ Fun fact: **I'm still discovering new things about myself and tech every day**
 
 <p align="center">
